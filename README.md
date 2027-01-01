@@ -30,6 +30,8 @@
   <img src=".github/banner-en.webp" alt="Trasluz. Your wallpaper shows through everything: the look of macOS for Arch, Ubuntu and Debian" width="100%">
 </p>
 
+https://github.com/user-attachments/assets/79842950-6ca3-4a97-b748-3645e1483200
+
 ## Why Trasluz
 
 Making GNOME look like a Mac by hand means gathering a theme, icons, pointers, fonts and many extensions, each from its own page and for its own version of GNOME. Here it is one line, and another one puts everything back.

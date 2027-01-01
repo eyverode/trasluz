@@ -30,6 +30,8 @@
   <img src=".github/banner-en.webp" alt="Trasluz. Dein Hintergrundbild scheint überall durch: das Aussehen von macOS für Arch, Ubuntu und Debian" width="100%">
 </p>
 
+https://github.com/user-attachments/assets/79842950-6ca3-4a97-b748-3645e1483200
+
 ## Warum Trasluz
 
 Wer GNOME von Hand wie einen Mac aussehen lassen will, sucht sich ein Theme, Symbole, Mauszeiger, Schriften und viele Erweiterungen zusammen, jedes auf seiner eigenen Seite und passend zur eigenen GNOME-Version. Hier reicht eine Zeile, und eine zweite macht alles rückgängig.

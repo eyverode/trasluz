@@ -30,6 +30,8 @@
   <img src=".github/banner-en.webp" alt="Trasluz. Seu papel de parede aparece através de tudo: a aparência do macOS para Arch, Ubuntu e Debian" width="100%">
 </p>
 
+https://github.com/user-attachments/assets/79842950-6ca3-4a97-b748-3645e1483200
+
 ## Por que o Trasluz
 
 Deixar o GNOME com cara de Mac na mão significa juntar um tema, ícones, ponteiros, fontes e várias extensões, cada uma na sua página e para a sua versão do GNOME. Aqui é uma linha, e outra devolve tudo como era.

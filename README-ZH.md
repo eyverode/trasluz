@@ -30,6 +30,8 @@
   <img src=".github/banner-en.webp" alt="Trasluz。你的壁纸，处处透得出来：适用于 Arch、Ubuntu 和 Debian 的 macOS 外观" width="100%">
 </p>
 
+https://github.com/user-attachments/assets/79842950-6ca3-4a97-b748-3645e1483200
+
 ## 为什么选择 Trasluz
 
 手动让 GNOME 拥有 Mac 的外观，需要收集主题、图标、光标、字体和许多扩展，它们各有各的页面，也各有适用的 GNOME 版本。在这里只需一行命令，再用另一行就能全部还原。

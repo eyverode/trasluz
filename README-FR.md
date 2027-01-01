@@ -30,6 +30,8 @@
   <img src=".github/banner-en.webp" alt="Trasluz. Votre fond d’écran transparaît partout : l’apparence de macOS pour Arch, Ubuntu et Debian" width="100%">
 </p>
 
+https://github.com/user-attachments/assets/79842950-6ca3-4a97-b748-3645e1483200
+
 ## Pourquoi Trasluz
 
 Donner à GNOME l’allure d’un Mac à la main oblige à réunir un thème, des icônes, des pointeurs, des polices et de nombreuses extensions, chacun sur sa propre page et pour sa version de GNOME. Ici, une ligne suffit, et une autre remet tout comme avant.

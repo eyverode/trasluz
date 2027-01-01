@@ -30,6 +30,8 @@
   <img src=".github/banner-en.webp" alt="Trasluz. 어디서나 배경화면이 비치는, Arch·Ubuntu·Debian용 macOS 스타일 데스크톱" width="100%">
 </p>
 
+https://github.com/user-attachments/assets/79842950-6ca3-4a97-b748-3645e1483200
+
 ## Trasluz를 쓰는 이유
 
 GNOME을 손수 Mac처럼 꾸미려면 테마, 아이콘, 포인터, 글꼴, 여러 확장 기능을 각자의 페이지에서 내 GNOME 버전에 맞는 것으로 일일이 모아야 합니다. 여기서는 한 줄이면 되고, 또 한 줄이면 모두 원래대로 돌아옵니다.

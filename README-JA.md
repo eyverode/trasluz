@@ -30,6 +30,8 @@
   <img src=".github/banner-en.webp" alt="Trasluz。どこにいても壁紙が透けて見える、Arch、Ubuntu、Debian 向けの macOS 風デスクトップ" width="100%">
 </p>
 
+https://github.com/user-attachments/assets/79842950-6ca3-4a97-b748-3645e1483200
+
 ## Trasluz を使う理由
 
 GNOME を手作業で Mac 風にするには、テーマ、アイコン、ポインター、フォント、そしてたくさんの拡張機能を、それぞれの配布ページから自分の GNOME に合う版を探して集める必要があります。Trasluz なら 1 行で済み、もう 1 行ですべて元に戻せます。
