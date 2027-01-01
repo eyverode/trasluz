@@ -1,0 +1,6 @@
+#!/bin/sh
+# macos27: Settings with Liquid Glass and the look of the icons in its Appearance page, or the terminal with its opacity, by the name this has.
+# See appearance/lib.rs. The terminal also gets names and colours for its tabs, panes and a command palette: see terminal/lib.rs.
+modules=/usr/local/lib/macos27/settings
+[ "${0##*/}" != kgx ] || modules=/usr/local/lib/macos27/terminal:$modules
+GIO_EXTRA_MODULES=$modules${GIO_EXTRA_MODULES:+:$GIO_EXTRA_MODULES} exec "/usr/bin/${0##*/}" "$@"

@@ -1,0 +1,10 @@
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Type = Path
+Target = usr/share/gnome-shell/gnome-shell-theme.gresource
+
+[Action]
+Description = Updating the macOS 27 login screen...
+When = PostTransaction
+Exec = /usr/bin/gjs -m /usr/local/share/macos27-login/build.js

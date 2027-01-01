@@ -1,0 +1,7 @@
+{
+  "uuid": "macos27@eyverode",
+  "name": "Trasluz",
+  "version-name": "2.0.0",
+  "description": "Mission Control over the whole wallpaper, volume in the corner, snipping bar and automatic scrolling.",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"]
+}

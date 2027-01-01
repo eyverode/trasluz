@@ -1,0 +1,7 @@
+{
+  "uuid": "macos27-lock@eyverode",
+  "name": "Golden Gate Lock Screen",
+  "description": "Keep GNOME’s clock and date above the account and password prompt.",
+  "shell-version": ["46", "48", "49", "50", "51"],
+  "session-modes": ["unlock-dialog"]
+}

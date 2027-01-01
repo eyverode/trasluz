@@ -1,0 +1,43 @@
+.macos27-lock-background {
+  background-color: rgba(9, 9, 16, 0.4);
+}
+.macos27-lock-heading {
+  padding-top: 90px;
+  font-family: "SF Pro Display";
+  color: white;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.36);
+}
+.macos27-lock-date { font-size: 30px; font-weight: 600; }
+.macos27-lock-time { font-size: 122px; font-weight: 700; }
+.unlock-dialog.macos27-lock .unlock-dialog-clock { spacing: 14px; }
+.unlock-dialog.macos27-lock .unlock-dialog-clock-hint {
+  margin-top: 0;
+  color: white;
+  background-color: rgba(16, 16, 20, 0.32);
+  border-radius: 24px;
+  padding: 8px 18px;
+}
+.unlock-dialog.macos27-lock .user-widget.vertical { spacing: 12px; }
+.unlock-dialog.macos27-lock .user-widget.vertical .user-icon { icon-size: 84px; }
+.unlock-dialog.macos27-lock .user-widget.vertical .user-icon StIcon { padding: 18px; }
+.unlock-dialog.macos27-lock .user-widget.vertical .user-widget-label {
+  font-family: "SF Pro Display";
+  font-weight: 600;
+  font-size: 21px;
+  color: white;
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.6);
+}
+.unlock-dialog.macos27-lock StEntry {
+  background-color: rgba(28, 28, 35, 0.48);
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  border-radius: 30px;
+  padding: 9px 16px;
+  color: white;
+  font-family: "SF Pro Display";
+}
+.unlock-dialog.macos27-lock StEntry:focus { border-color: rgba(255, 255, 255, 0.8); }
+.unlock-dialog.macos27-lock StEntry StLabel.hint-text { color: rgba(255, 255, 255, 0.86); }
+/* Since GNOME 51 the entry ends in an arrow that submits, after the eye. install.sh gives it its size. */
+.unlock-dialog.macos27-lock .login-dialog-prompt-entry-area StEntry:ltr { padding-right: 42px; }
+.unlock-dialog.macos27-lock .login-dialog-prompt-entry-area StEntry:rtl { padding-left: 42px; }
+.unlock-dialog.macos27-lock .login-dialog-message { color: white; font-size: 14px; }

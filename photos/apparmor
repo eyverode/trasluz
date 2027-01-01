@@ -1,0 +1,7 @@
+# WebKit needs a user namespace for its sandbox on Ubuntu since 24.04.
+abi <abi/4.0>,
+include <tunables/global>
+
+profile macos27-photos /usr/local/share/macos27-photos/macos27-photos flags=(unconfined) {
+  userns,
+}

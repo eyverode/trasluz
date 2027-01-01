@@ -1,0 +1,207 @@
+.osd-window { margin: 40px 12px; }
+
+/* The snipping bar. Its glass is drawn in snip/glass.js; these backgrounds are what is left without it, and give the shadow its shape. */
+.macos27-snip-shade { background-color: rgba(0, 0, 0, 0.42); }
+.macos27-snip-border { border: 2px solid rgba(255, 255, 255, 0.95); border-radius: 3px; }
+.macos27-snip-bar { border-radius: 24px; background-color: rgba(38, 38, 42, 0.86); box-shadow: 0 10px 34px 0 rgba(0, 0, 0, 0.42); }
+.macos27-snip-handle { width: 56px; height: 5px; border-radius: 3px; background-color: rgba(255, 255, 255, 0.75); box-shadow: 0 1px 6px 0 rgba(0, 0, 0, 0.5); }
+.macos27-snip-row { padding: 6px; spacing: 3px; }
+.macos27-snip-button { min-width: 36px; height: 36px; padding: 0; border: none; border-radius: 18px; color: white; background-color: transparent; font-size: 11pt; font-weight: 500; transition-duration: 120ms; }
+.macos27-snip-button StIcon { icon-size: 21px; padding: 0 7.5px; }
+.macos27-snip-button StLabel { padding: 0 12px; }
+.macos27-snip-button:hover, .macos27-snip-button:focus { background-color: rgba(255, 255, 255, 0.16); }
+.macos27-snip-button:focus { box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.75); }
+.macos27-snip-button:active { background-color: rgba(255, 255, 255, 0.3); }
+.macos27-snip-button:checked { background-color: rgba(255, 255, 255, 0.26); }
+.macos27-snip-done { background-color: #0a84ff; }
+.macos27-snip-done:hover, .macos27-snip-done:focus { background-color: #3d9dff; }
+.macos27-snip-segment { border-radius: 18px; background-color: rgba(0, 0, 0, 0.26); }
+.macos27-snip-segment .macos27-snip-button:checked { background-color: #0a84ff; }
+.macos27-snip-options { padding: 6px; }
+.macos27-snip-option { border-radius: 14px; }
+.macos27-snip-option > StBoxLayout { min-width: 270px; padding: 0 10px 0 2px; }
+.macos27-snip-line { width: 1px; height: 20px; margin: 0 5px; background-color: rgba(255, 255, 255, 0.22); }
+.macos27-snip-swatch { min-width: 30px; }
+.macos27-snip-colour { width: 18px; height: 18px; border-radius: 9px; margin: 9px 6px; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.35); }
+.macos27-snip-sample { width: 26px; height: 26px; border-radius: 13px; margin: 0 6px 0 5px; box-shadow: 0 0 0 1.5px rgba(255, 255, 255, 0.6); }
+.macos27-snip-note { padding: 0 10px 0 16px; color: white; font-size: 11pt; font-weight: 500; }
+.macos27-snip-tip, .macos27-snip-value { padding: 5px 12px; border-radius: 13px; color: white; background-color: rgba(38, 38, 42, 0.92); font-size: 10pt; font-weight: 500; box-shadow: 0 4px 14px 0 rgba(0, 0, 0, 0.35); }
+.macos27-snip-word { border-radius: 3px; background-color: rgba(10, 132, 255, 0.16); }
+.macos27-snip-word:selected { background-color: rgba(10, 132, 255, 0.48); }
+.macos27-snip-loupe { border-radius: 66px; background-color: rgba(255, 255, 255, 0.95); box-shadow: 0 8px 26px 0 rgba(0, 0, 0, 0.45); }
+.macos27-snip-frame { border: 3px solid #ff453a; border-radius: 4px; }
+.macos27-snip-stop { margin: 2px 4px; padding: 0 9px; border-radius: 12px; color: white; background-color: #ff453a; font-weight: 600; font-feature-settings: "tnum"; }
+.macos27-snip-stop:hover, .macos27-snip-stop:focus { background-color: #ff6961; }
+.macos27-snip-stop StIcon { icon-size: 14px; margin-right: 5px; }
+
+/* Control Center: each switch is one pill of glass, and the whole pill is blue while it is on. Blur my Shell paints the two halves of the ones with a menu,
+   hence the long selectors. The arrow stays as the end of the pill that opens the menu. GNOME 46 has other names for the pill and its arrow. */
+.popup-menu-content.quick-settings .quick-toggle.button,
+.popup-menu-content.quick-settings .quick-toggle-has-menu,
+.popup-menu-content.quick-settings .quick-menu-toggle { min-width: 188px; max-width: 188px; min-height: 60px; padding: 0 !important; border: none; border-radius: 99px; background-color: rgba(255, 255, 255, 0.15) !important; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.3), 0 3px 9px 0 rgba(0, 0, 0, 0.12) !important; }
+.popup-menu-content.quick-settings .quick-toggle.button:hover,
+.popup-menu-content.quick-settings .quick-toggle-has-menu:hover,
+.popup-menu-content.quick-settings .quick-menu-toggle:hover { background-color: rgba(255, 255, 255, 0.2) !important; }
+.popup-menu-content.quick-settings .quick-toggle.button:active,
+.popup-menu-content.quick-settings .quick-toggle-has-menu:active,
+.popup-menu-content.quick-settings .quick-menu-toggle:active { background-color: rgba(255, 255, 255, 0.26) !important; }
+.popup-menu-content.quick-settings .quick-toggle.button:checked,
+.popup-menu-content.quick-settings .quick-toggle-has-menu:checked,
+.popup-menu-content.quick-settings .quick-menu-toggle:checked { background-color: #007aff !important; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.22), 0 3px 9px 0 rgba(0, 0, 0, 0.12) !important; }
+.popup-menu-content.quick-settings .quick-toggle.button:checked:hover,
+.popup-menu-content.quick-settings .quick-toggle-has-menu:checked:hover,
+.popup-menu-content.quick-settings .quick-menu-toggle:checked:hover { background-color: #1f8aff !important; }
+.popup-menu-content.quick-settings .quick-toggle.button:checked:active,
+.popup-menu-content.quick-settings .quick-toggle-has-menu:checked:active,
+.popup-menu-content.quick-settings .quick-menu-toggle:checked:active { background-color: #0068d9 !important; }
+.popup-menu-content.quick-settings .quick-toggle-has-menu .quick-toggle.button,
+.popup-menu-content.quick-settings .quick-toggle-has-menu .quick-toggle.button:hover,
+.popup-menu-content.quick-settings .quick-toggle-has-menu .quick-toggle.button:active,
+.popup-menu-content.quick-settings .quick-menu-toggle .quick-toggle.button,
+.popup-menu-content.quick-settings .quick-menu-toggle .quick-toggle.button:hover,
+.popup-menu-content.quick-settings .quick-menu-toggle .quick-toggle.button:active { min-width: auto; max-width: auto; background-color: transparent !important; box-shadow: none !important; }
+.popup-menu-content.quick-settings .quick-toggle-has-menu .quick-toggle-menu-button.icon-button,
+.popup-menu-content.quick-settings .quick-toggle-has-menu .quick-toggle-menu-button.icon-button:hover,
+.popup-menu-content.quick-settings .quick-toggle-has-menu .quick-toggle-menu-button.icon-button:active,
+.popup-menu-content.quick-settings .quick-toggle-has-menu .quick-toggle-menu-button.icon-button:checked:hover,
+.popup-menu-content.quick-settings .quick-toggle-has-menu .quick-toggle-menu-button.icon-button:checked:active,
+.popup-menu-content.quick-settings .quick-menu-toggle .quick-toggle-arrow.icon-button,
+.popup-menu-content.quick-settings .quick-menu-toggle .quick-toggle-arrow.icon-button:hover,
+.popup-menu-content.quick-settings .quick-menu-toggle .quick-toggle-arrow.icon-button:active,
+.popup-menu-content.quick-settings .quick-menu-toggle .quick-toggle-arrow.icon-button:checked:hover,
+.popup-menu-content.quick-settings .quick-menu-toggle .quick-toggle-arrow.icon-button:checked:active { min-width: 0; min-height: 0; margin: 0; padding: 0 16px 0 8px; border: none; border-radius: 99px; background-color: transparent !important; box-shadow: none !important; }
+.popup-menu-content.quick-settings .quick-toggle-has-menu .quick-toggle-menu-button.icon-button:rtl,
+.popup-menu-content.quick-settings .quick-menu-toggle .quick-toggle-arrow.icon-button:rtl { padding: 0 8px 0 16px; }
+.popup-menu-content.quick-settings .quick-toggle.button:focus,
+.popup-menu-content.quick-settings .quick-toggle-has-menu .quick-toggle.button:focus,
+.popup-menu-content.quick-settings .quick-menu-toggle .quick-toggle.button:focus,
+.popup-menu-content.quick-settings .quick-toggle-has-menu .quick-toggle-menu-button.icon-button:focus,
+.popup-menu-content.quick-settings .quick-menu-toggle .quick-toggle-arrow.icon-button:focus { box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.75) !important; }
+.popup-menu-content.quick-settings .quick-toggle.button > StBoxLayout { padding: 0 14px 0 10px; spacing: 8px; }
+.popup-menu-content.quick-settings .quick-toggle.button:rtl > StBoxLayout { padding: 0 10px 0 14px; }
+.popup-menu-content.quick-settings .quick-toggle-has-menu .quick-toggle.button > StBoxLayout,
+.popup-menu-content.quick-settings .quick-menu-toggle .quick-toggle.button > StBoxLayout { padding: 0 0 0 10px; }
+.popup-menu-content.quick-settings .quick-toggle-has-menu .quick-toggle.button:rtl > StBoxLayout,
+.popup-menu-content.quick-settings .quick-menu-toggle .quick-toggle.button:rtl > StBoxLayout { padding: 0 10px 0 0; }
+.popup-menu-content.quick-settings .quick-toggle.button .quick-toggle-icon,
+.popup-menu-content.quick-settings .quick-toggle.button:checked .quick-toggle-icon { min-width: 28px; min-height: 28px; background-color: transparent; }
+.popup-menu-content.quick-settings .quick-toggle.button:checked .quick-toggle-icon { color: white; }
+/* The menu that the arrow opens: control.js gives it the width of the switches. */
+.quick-toggle-menu { margin: 12px 0 0; }
+.bms-popup-background-dark .popup-menu-content.quick-settings .quick-toggle.button,
+.bms-popup-background-dark .popup-menu-content.quick-settings .quick-toggle-has-menu .quick-toggle-menu-button.icon-button,
+.bms-popup-background-dark .popup-menu-content.quick-settings .quick-menu-toggle .quick-toggle-arrow.icon-button { color: white; }
+.bms-popup-background-light .popup-menu-content.quick-settings .quick-toggle.button,
+.bms-popup-background-light .popup-menu-content.quick-settings .quick-toggle-has-menu .quick-toggle-menu-button.icon-button,
+.bms-popup-background-light .popup-menu-content.quick-settings .quick-menu-toggle .quick-toggle-arrow.icon-button { color: rgba(0, 0, 0, 0.85); }
+.bms-popup-background-light .popup-menu-content.quick-settings .quick-toggle.button:checked,
+.bms-popup-background-light .popup-menu-content.quick-settings .quick-toggle-has-menu:checked .quick-toggle-menu-button.icon-button,
+.bms-popup-background-light .popup-menu-content.quick-settings .quick-menu-toggle:checked .quick-toggle-arrow.icon-button { color: white; }
+.macos27-plain.bms-popup-background-light .popup-menu-content.quick-settings .quick-toggle.button,
+.macos27-plain.bms-popup-background-light .popup-menu-content.quick-settings .quick-toggle-has-menu,
+.macos27-plain.bms-popup-background-light .popup-menu-content.quick-settings .quick-menu-toggle { background-color: rgba(0, 0, 0, 0.06) !important; }
+.macos27-plain.bms-popup-background-light .popup-menu-content.quick-settings .quick-toggle.button:checked,
+.macos27-plain.bms-popup-background-light .popup-menu-content.quick-settings .quick-toggle-has-menu:checked,
+.macos27-plain.bms-popup-background-light .popup-menu-content.quick-settings .quick-menu-toggle:checked { background-color: #007aff !important; }
+.macos27-plain.bms-popup-background-light .popup-menu-content.quick-settings .quick-toggle-has-menu .quick-toggle.button,
+.macos27-plain.bms-popup-background-light .popup-menu-content.quick-settings .quick-menu-toggle .quick-toggle.button { background-color: transparent !important; }
+/* What runs in the background: a line of text over all the width, not a switch. */
+.popup-menu-content.quick-settings .quick-toggle.button.background-apps-quick-toggle { min-width: auto; max-width: auto; min-height: 40px; }
+.popup-menu-content.quick-settings .quick-toggle.button.background-apps-quick-toggle .quick-toggle-icon { min-width: 0; min-height: 0; background-color: transparent; }
+
+/* bar.js: over a light wallpaper the text of the bar is black, without the shadow that white text needs. */
+#panel.macos27-over-light .panel-button, #panel.macos27-over-light .panel-button:hover, #panel.macos27-over-light .panel-button:active, #panel.macos27-over-light .panel-button:checked,
+#panel.macos27-over-light .panel-button.clock-display .clock, #panel.macos27-over-light .panel-button StLabel, #panel.macos27-over-light StIcon { color: rgba(0, 0, 0, 0.85) !important; text-shadow: none; icon-shadow: none; }
+
+/* The widgets of the desktop. Sizes of macOS: 164 px squares, text in px so that it does not follow the size of the font. */
+.macos27-widget, .macos27-widget-drawing { width: 164px; height: 164px; }
+.macos27-widget { border-radius: 26px; }
+.macos27-widget-solid { box-shadow: 0 6px 18px 0 rgba(0, 0, 0, 0.22); }
+.macos27-widget-solid.macos27-widget-light { background-color: #ffffff; color: #1d1d1f; }
+.macos27-widget-solid.macos27-widget-dark { background-color: #1c1c1e; color: #ffffff; }
+/* The sky is drawn by what lies over the square: a gradient on the square itself casts a heavier shadow than the others. */
+.macos27-widget-solid.macos27-widget-weather { color: #ffffff; background-color: #343850; }
+.macos27-widget-solid.macos27-widget-weather.macos27-widget-day-sky { background-color: #508fd3; }
+.macos27-widget-glass { color: rgba(255, 255, 255, 0.82); }
+.macos27-widget-glass.macos27-widget-light.macos27-widget-liquid { color: rgba(0, 0, 0, 0.78); }
+.macos27-widget-glass.macos27-widget-light.macos27-widget-liquid .macos27-widget-off { color: rgba(0, 0, 0, 0.42); }
+.macos27-widget-glass.macos27-widget-light.macos27-widget-liquid .macos27-widget-today { background-color: rgba(0, 0, 0, 0.7); color: #ffffff; }
+/* Where the one that is being dragged will stay. */
+.macos27-widget-place { width: 164px; height: 164px; border-radius: 26px; background-color: rgba(255, 255, 255, 0.18); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.55); }
+.macos27-widget-pane { width: 164px; height: 164px; border-radius: 26px; }
+
+.macos27-widget-month { padding: 16px 12px 0 12px; }
+.macos27-widget-title { height: 15px; margin-left: 6px; font-size: 11px; font-weight: bold; }
+.macos27-widget-solid .macos27-widget-title { color: #fc3c44; }
+.macos27-widget-header { height: 22px; }
+.macos27-widget-week { height: 19px; }
+.macos27-widget-six { height: 17px; }
+.macos27-widget-cell { width: 20px; }
+.macos27-widget-day { width: 18px; height: 18px; border-radius: 9px; font-size: 11px; font-weight: bold; font-feature-settings: "tnum"; }
+.macos27-widget-solid.macos27-widget-light .macos27-widget-off { color: #86868b; }
+.macos27-widget-solid.macos27-widget-dark .macos27-widget-off, .macos27-widget-glass .macos27-widget-off { color: rgba(255, 255, 255, 0.5); }
+.macos27-widget-solid .macos27-widget-today { background-color: #fc3c44; color: #ffffff; }
+.macos27-widget-glass .macos27-widget-today { background-color: rgba(255, 255, 255, 0.8); color: #4a3a30; }
+
+.macos27-widget-sky { padding: 13px 18px 14px 18px; border-radius: 26px; }
+.macos27-widget-solid .macos27-widget-sky { background-gradient-direction: vertical; background-gradient-start: #292b40; background-gradient-end: #40465f; }
+.macos27-widget-solid .macos27-widget-sky.macos27-widget-daytime { background-gradient-direction: vertical; background-gradient-start: #3473c4; background-gradient-end: #6ba6e0; }
+.macos27-widget-city { font-size: 15px; font-weight: bold; }
+.macos27-widget-degrees { font-size: 46px; font-weight: 300; }
+.macos27-widget-icon { icon-size: 18px; margin-bottom: 3px; }
+.macos27-widget-sky-text { font-size: 13px; font-weight: bold; }
+
+/* Liquid Glass off: plain sheets, with the text that Blur my Shell gives to a light and to a dark one. */
+.macos27-plain.bms-popup-background-light .popup-menu-content,
+.macos27-plain.bms-popup-background-light .candidate-popup-content,
+.macos27-plain.bms-popup-background-light .quick-settings,
+.macos27-plain.bms-popup-background-light .osd-window,
+.macos27-plain.bms-popup-background-light .resize-popup,
+.macos27-plain.bms-popup-background-light .switcher-list,
+.macos27-plain.bms-popup-background-light .workspace-switcher,
+.macos27-plain.bms-popup-background-light .notification-banner,
+.macos27-plain.bms-popup-background-light .modal-dialog,
+.macos27-plain.bms-popup-background-light .run-dialog,
+.macos27-plain.bms-popup-background-light .clipboard-dialog,
+.macos27-plain.bms-popup-background-light #dashtodockContainer #dash .dash-background,
+.macos27-plain.bms-popup-background-light .bms-popup-blur-target { background-color: rgba(242, 242, 245, 0.97) !important; border-color: rgba(0, 0, 0, 0.12) !important; }
+.macos27-plain.bms-popup-background-dark .popup-menu-content,
+.macos27-plain.bms-popup-background-dark .candidate-popup-content,
+.macos27-plain.bms-popup-background-dark .quick-settings,
+.macos27-plain.bms-popup-background-dark .osd-window,
+.macos27-plain.bms-popup-background-dark .resize-popup,
+.macos27-plain.bms-popup-background-dark .switcher-list,
+.macos27-plain.bms-popup-background-dark .workspace-switcher,
+.macos27-plain.bms-popup-background-dark .notification-banner,
+.macos27-plain.bms-popup-background-dark .modal-dialog,
+.macos27-plain.bms-popup-background-dark .run-dialog,
+.macos27-plain.bms-popup-background-dark .clipboard-dialog,
+.macos27-plain.bms-popup-background-dark #dashtodockContainer #dash .dash-background,
+.macos27-plain.bms-popup-background-dark .bms-popup-blur-target { background-color: rgba(42, 42, 45, 0.97) !important; border-color: rgba(255, 255, 255, 0.14) !important; }
+/* White over a white sheet would not be seen. */
+.macos27-plain.bms-popup-background-light .quick-settings .quick-slider { background-color: rgba(0, 0, 0, 0.06) !important; }
+.macos27-plain.bms-popup-background-light .quick-settings .quick-slider .slider { -barlevel-background-color: rgba(0, 0, 0, 0.12); -barlevel-active-background-color: rgba(0, 0, 0, 0.55); }
+/* The search of Search Light has a second background. */
+.bms-popup-background-light #searchLightBlurredBackground, .bms-popup-background-dark #searchLightBlurredBackground { background: transparent !important; border-color: transparent !important; }
+.bms-popup-background-light #searchLight #searchLightBox * { color: rgba(0, 0, 0, 0.85) !important; }
+
+/* Over the light wallpaper, the hint of the search in the overview was lost. */
+#overview .search-entry StLabel.hint-text { color: rgba(255, 255, 255, 0.85); }
+
+/* The dialogs of the system (power off, log out, passwords, permissions) as the alerts of gtk/base.css: capsules, and the last answer in blue.
+   Blur my Shell painted every answer in the same grey, with a thick frame on the first one. The class is there twice to weigh more than its own. */
+.modal-dialog .modal-dialog-button-box { spacing: 12px; }
+.modal-dialog .modal-dialog-button-box .modal-dialog-button { border-radius: 99px; font-weight: normal; }
+.bms-popup-background-light .modal-dialog .modal-dialog-button-box .modal-dialog-button.modal-dialog-button:last-child,
+.bms-popup-background-dark .modal-dialog .modal-dialog-button-box .modal-dialog-button.modal-dialog-button:last-child { background-color: #0088ff !important; color: #ffffff !important; }
+.bms-popup-background-light .modal-dialog .modal-dialog-button-box .modal-dialog-button.modal-dialog-button:last-child:hover,
+.bms-popup-background-dark .modal-dialog .modal-dialog-button-box .modal-dialog-button.modal-dialog-button:last-child:hover { background-color: #1a94ff !important; }
+.bms-popup-background-light .modal-dialog .modal-dialog-button-box .modal-dialog-button.modal-dialog-button:last-child:active,
+.bms-popup-background-dark .modal-dialog .modal-dialog-button-box .modal-dialog-button.modal-dialog-button:last-child:active { background-color: #0070d6 !important; }
+.bms-popup-background-light .modal-dialog .modal-dialog-button-box .modal-dialog-button.modal-dialog-button:last-child:insensitive,
+.bms-popup-background-dark .modal-dialog .modal-dialog-button-box .modal-dialog-button.modal-dialog-button:last-child:insensitive { background-color: rgba(0, 136, 255, 0.45) !important; }
+/* Where the keyboard is: a thin ring inside. */
+.bms-popup-background-light .modal-dialog .modal-dialog-button-box .modal-dialog-button.modal-dialog-button:focus { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.35) !important; }
+.bms-popup-background-dark .modal-dialog .modal-dialog-button-box .modal-dialog-button.modal-dialog-button:focus,
+.bms-popup-background-light .modal-dialog .modal-dialog-button-box .modal-dialog-button.modal-dialog-button:last-child:focus,
+.bms-popup-background-dark .modal-dialog .modal-dialog-button-box .modal-dialog-button.modal-dialog-button:last-child:focus { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.55) !important; }

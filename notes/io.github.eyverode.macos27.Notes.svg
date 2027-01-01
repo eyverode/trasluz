@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-274 -274 4388 4388" width="4388" height="4388">
+  <title>Notes</title>
+  <defs>
+    <linearGradient id="binding" x2="0%" y2="100%">
+      <stop stop-color="#f4d981"/><stop offset="1" stop-color="#f4c52d"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0%" y2="100%">
+      <stop stop-color="#939393"/><stop offset="1" stop-color="#d7d7d7"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop offset="0.0000" stop-color="#fff" stop-opacity="0.69"/><stop offset="0.0026" stop-color="#fff" stop-opacity="0.61"/><stop offset="0.0078" stop-color="#fff" stop-opacity="0.46"/><stop offset="0.0130" stop-color="#fff" stop-opacity="0.29"/><stop offset="0.0182" stop-color="#fff" stop-opacity="0.16"/><stop offset="0.0247" stop-color="#fff" stop-opacity="0.065"/><stop offset="0.0339" stop-color="#fff" stop-opacity="0.014"/><stop offset="0.0521" stop-color="#fff" stop-opacity="0"/><stop offset="0.9479" stop-color="#fff" stop-opacity="0"/><stop offset="0.9661" stop-color="#fff" stop-opacity="0.014"/><stop offset="0.9753" stop-color="#fff" stop-opacity="0.065"/><stop offset="0.9818" stop-color="#fff" stop-opacity="0.16"/><stop offset="0.9870" stop-color="#fff" stop-opacity="0.29"/><stop offset="0.9922" stop-color="#fff" stop-opacity="0.46"/><stop offset="0.9974" stop-color="#fff" stop-opacity="0.61"/><stop offset="1.0000" stop-color="#fff" stop-opacity="0.69"/>
+    </linearGradient>
+  </defs>
+  <path fill="#fff" d="M0 888C0 405 405 0 888 0H2952C3435 0 3840 405 3840 888V2948C3840 3437 3437 3840 2948 3840H892C403 3840 0 3437 0 2948Z"/>
+  <path fill="url(#binding)" d="M0 960V888C0 405 405 0 888 0H2952C3435 0 3840 405 3840 888V960Z"/>
+  <path fill="url(#shadow)" d="M0 960H3840V1056H0Z"/>
+  <path fill="url(#edge)" d="M0 960H3840V1056H0Z"/>
+  <g fill="#c2c1c5">
+    <circle cx="48" cy="1168" r="48"/>
+    <circle cx="208" cy="1168" r="48"/>
+    <circle cx="368" cy="1168" r="48"/>
+    <circle cx="528" cy="1168" r="48"/>
+    <circle cx="688" cy="1168" r="48"/>
+    <circle cx="848" cy="1168" r="48"/>
+    <circle cx="1008" cy="1168" r="48"/>
+    <circle cx="1168" cy="1168" r="48"/>
+    <circle cx="1328" cy="1168" r="48"/>
+    <circle cx="1488" cy="1168" r="48"/>
+    <circle cx="1648" cy="1168" r="48"/>
+    <circle cx="1808" cy="1168" r="48"/>
+    <circle cx="1968" cy="1168" r="48"/>
+    <circle cx="2128" cy="1168" r="48"/>
+    <circle cx="2288" cy="1168" r="48"/>
+    <circle cx="2448" cy="1168" r="48"/>
+    <circle cx="2608" cy="1168" r="48"/>
+    <circle cx="2768" cy="1168" r="48"/>
+    <circle cx="2928" cy="1168" r="48"/>
+    <circle cx="3088" cy="1168" r="48"/>
+    <circle cx="3248" cy="1168" r="48"/>
+    <circle cx="3408" cy="1168" r="48"/>
+    <circle cx="3568" cy="1168" r="48"/>
+    <circle cx="3728" cy="1168" r="48"/>
+  </g>
+  <path stroke="#c7c6ca" stroke-width="64" d="M0 1920H3840M0 2880H3840"/>
+</svg>

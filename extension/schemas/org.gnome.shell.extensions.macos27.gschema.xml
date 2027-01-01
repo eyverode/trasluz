@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Changed in Settings, Appearance (appearance/lib.rs), and read by liquid.js and icons.js. -->
+<schemalist>
+  <schema id="org.gnome.shell.extensions.macos27" path="/org/gnome/shell/extensions/macos27/">
+    <key name="liquid-glass" type="b">
+      <default>true</default>
+      <summary>Windows, dock, menus and widgets are glass</summary>
+    </key>
+    <key name="glass-style" type="s">
+      <choices><choice value="clear"/><choice value="tinted"/></choices>
+      <default>'clear'</default>
+      <summary>How much of what is behind the glass shows</summary>
+    </key>
+    <key name="glass-blur" type="i">
+      <range min="0" max="100"/>
+      <default>30</default>
+      <summary>How much the glass blurs what is behind</summary>
+    </key>
+    <key name="icon-style" type="s">
+      <choices><choice value="default"/><choice value="dark"/><choice value="clear"/><choice value="tinted"/></choices>
+      <default>'default'</default>
+      <summary>The look of the icons of the applications and of the widgets</summary>
+    </key>
+    <key name="icon-tint" type="s">
+      <choices><choice value="accent"/><choice value="blue"/><choice value="teal"/><choice value="green"/><choice value="yellow"/><choice value="orange"/><choice value="red"/><choice value="pink"/><choice value="purple"/><choice value="slate"/></choices>
+      <default>'accent'</default>
+      <summary>The colour of tinted icons</summary>
+    </key>
+    <!-- The snipping bar opens as it was used the last time, and Enter or the space bar does it again. -->
+    <key name="terminal-opacity" type="i">
+      <range min="20" max="100"/>
+      <default>100</default>
+      <summary>How opaque the background of the terminal is, in percent</summary>
+    </key>
+    <key name="snip-mode" type="s">
+      <choices><choice value="rectangle"/><choice value="freeform"/><choice value="window"/><choice value="screen"/><choice value="colour"/><choice value="text"/></choices>
+      <default>'rectangle'</default>
+      <summary>The last thing that was taken</summary>
+    </key>
+    <key name="snip-records" type="b">
+      <default>false</default>
+      <summary>The last time it was a recording</summary>
+    </key>
+    <key name="snip-area" type="(iiii)">
+      <default>(0, 0, 0, 0)</default>
+      <summary>The last rectangle: x, y, width and height</summary>
+    </key>
+    <key name="snip-copy" type="b">
+      <default>true</default>
+      <summary>Copy each snip and recording to the clipboard</summary>
+    </key>
+    <key name="snip-save" type="b">
+      <default>true</default>
+      <summary>Save each snip in the folder of the screenshots</summary>
+    </key>
+    <key name="snip-edit" type="b">
+      <default>false</default>
+      <summary>Stay after a snip, to draw on it or to choose words, instead of closing at once</summary>
+    </key>
+    <key name="snip-hide" type="b">
+      <default>false</default>
+      <summary>Hide the snipping bar until the pointer is near</summary>
+    </key>
+    <key name="snip-tool" type="s">
+      <default>'pen'</default>
+      <summary>The last tool to draw with</summary>
+    </key>
+    <key name="snip-colours" type="(ss)">
+      <default>('#ff453a', '#ffd60a')</default>
+      <summary>The last colours of the pen and the shapes, and of the highlighter</summary>
+    </key>
+    <key name="update-notice" type="b">
+      <default>true</default>
+      <summary>Look once a day for a new version and say it</summary>
+    </key>
+    <key name="update-checked" type="x">
+      <default>0</default>
+      <summary>When it last looked, in seconds since 1970</summary>
+    </key>
+    <key name="update-seen" type="s">
+      <default>''</default>
+      <summary>The last version it announced</summary>
+    </key>
+  </schema>
+</schemalist>

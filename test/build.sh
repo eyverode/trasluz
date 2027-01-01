@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+# Run in Ubuntu 22.04 on the target architecture, with the runner's stable Rust toolchain.
+set -Eeuo pipefail
+export DEBIAN_FRONTEND=noninteractive
+apt-get update -qq
+apt-get install -y -qq --no-install-recommends build-essential ca-certificates pkg-config libsqlite3-dev libgtk-4-dev libwebkitgtk-6.0-dev >/dev/null
+cargo fmt --all --check
+cargo clippy --workspace --locked --all-targets --all-features -- -D warnings
+cargo test --workspace --locked --release
+cargo build --release -p macos27-notes -p macos27-photos --locked
+cargo build --profile compact -p macos27-scroll -p macos27-setup -p macos27-files -p macos27-files-old -p macos27-appearance -p macos27-terminal --locked
+cp target/compact/macos27-{scroll,setup} target/release/
+cp target/compact/libmacos27_files.so target/release/macos27-files
+cp target/compact/libmacos27_files_old.so target/release/macos27-files-old
+cp target/compact/libmacos27_appearance.so target/release/macos27-appearance
+cp target/compact/libmacos27_terminal.so target/release/macos27-terminal
+mkdir -p dist
+for program in "$@"; do
+  asset=$program-$(uname -m)
+  install -m 755 "target/release/$program" "dist/$asset"
+  (cd dist && sha256sum "$asset" | tee "$asset.sha256")
+done
+if [[ $(uname -m) == x86_64 ]]; then
+  # Keep the pipe interface, fault injection and JS test hooks out of the shipped executable.
+  cargo build --release --locked -p macos27-notes -p macos27-photos --features test-driver
+  for program in macos27-notes macos27-photos; do
+    install -m 755 "target/release/$program" "dist/$program-test"
+  done
+fi

@@ -1,0 +1,16 @@
+[package]
+name = "macos27-setup"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT"
+
+[[bin]]
+name = "macos27-setup"
+path = "main.rs"
+
+[dependencies]
+glib = { version = "0.21", features = ["v2_72"] }
+gio = "0.21"
+gdk-pixbuf = "0.21"
+serde_json = { version = "1", features = ["preserve_order"] }

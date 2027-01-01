@@ -1,0 +1,18 @@
+# Quick checks of every change, and the programs of the release. The long tests of the desktop are in test.yml.
+name: check
+on:
+  push: { branches: [main] }
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  native:
+    uses: ./.github/workflows/native.yml
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash test/native.sh
+      - run: bash test/appearance.sh
+      - run: bash test/gtk.sh
+      - run: bash test/folder.sh
+      - run: shellcheck -S warning install.sh arch.sh test/*.sh

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE wallpapers SYSTEM "gnome-wp-list.dtd">
+<wallpapers>
+  <wallpaper deleted="false">
+    <name>Golden Gate</name>
+    <filename>@DIR@/macos27-light.jpg</filename>
+    <filename-dark>@DIR@/macos27-dark.jpg</filename-dark>
+    <options>zoom</options>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Iridescence</name>
+    <filename>@DIR@/macos27-iridescence-light.jpg</filename>
+    <filename-dark>@DIR@/macos27-iridescence-dark.jpg</filename-dark>
+    <options>zoom</options>
+  </wallpaper>
+</wallpapers>
