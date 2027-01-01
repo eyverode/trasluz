@@ -117,7 +117,7 @@ footer { padding: 72px var(--side) 64px; font-size: 16px; color: var(--soft); di
   body { font-size: 17px; } .head, .system, .two, .say { grid-template-columns: minmax(0, 1fr); } .head { align-items: start; }
   .fear { display: flex; flex-direction: column; align-items: stretch; } .fear:nth-of-type(even) blockquote { order: 0; }
   .word { font-size: min(46vw, 25svh); line-height: .74; letter-spacing: -.07em; } .word span { display: block; } .word span + span { margin-left: .42em; } .face { place-items: start center; padding: calc(var(--bar) + 36px) 0 0; }
-  .hero { --pw: min(48vw, 27svh); --ph: min(50vw, 28svh); min-height: 790px; } .hero::after { height: 57%; background: linear-gradient(#1c161200, #1c1612e6 44%, var(--night)); } .say { gap: 22px; }
+  .hero { --pw: min(48vw, 27svh); --ph: min(50vw, 28svh); min-height: 856px; } .hero::after { height: 57%; background: linear-gradient(#1c161200, #1c1612e6 44%, var(--night)); } .say { gap: 22px; }
   .desk { --pw: 62%; --ph: 74%; } .changes::before { filter: brightness(.62); } .says { min-height: 9em; } .end ol { grid-template-columns: minmax(0, 1fr); } .gone { aspect-ratio: 16/10; }
   .dock { padding: 10px 12px; gap: 8px; border-radius: 24px; } .app { width: 46px; height: 46px; border-radius: 13px; } .app svg { width: 26px; } .shot, .choose { width: 100%; } .choose { grid-template-columns: minmax(0, 1fr); } .dock { order: -1; margin-inline: auto; }
 }
