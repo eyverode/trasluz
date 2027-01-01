@@ -559,7 +559,7 @@ copy_system() { # A restore point of the whole system, before the first change. 
     options+=(--rsync --snapshot-device "${root%%[*}") # on its own it takes the first partition, which can be /boot
   fi
   say "Copying the whole system with Timeshift, to be able to go back (several minutes)"
-  # Twice: on two test machines Timeshift once said "Backup location not mounted" about the disk that was running, and one time as if all had gone well. Cause unknown.
+  # Again if there is no copy: when udev does not know the disk yet, Timeshift says "Backup location not mounted", sometimes with exit code 0.
   copy_made() { [[ $(sudo timeshift --list --scripted 2>/dev/null </dev/null) == *"Before Golden Gate"* ]]; }
   { apt_get install -y -qq timeshift && { sudo timeshift "${options[@]}"; copy_made || { sleep 5; sudo timeshift "${options[@]}"; }; }; } </dev/null >"$work/log" 2>&1 || true
   copy_made || { failure "The copy of the system failed:"; tail -15 "$work/log" >&2; return 0; }
